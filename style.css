@@ -1,0 +1,22 @@
+#h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:thistle;
+}
+
+#p1{
+    text-shadow: 2px 2px 3px rebeccapurple;
+    font-size: 40px;
+}
+
+#p2{
+    box-shadow: 2px 2px 3px yellow;
+    font-size: 40px;
+}
+
+#p3{
+    text-decoration: underline;
+}
+
+#p4{
+    text-decoration: overline;
+}
